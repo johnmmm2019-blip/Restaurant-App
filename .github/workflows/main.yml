@@ -1,0 +1,3 @@
+git remote add origin https://github.com/johnmmm2019-blip/Restaurant-App.git
+git branch -M main
+git push -u origin main
